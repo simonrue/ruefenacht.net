@@ -1,58 +1,60 @@
 # ruefenacht.net
 
-Persoenliche Website von Simon Ruefenacht mit Schwerpunkten rund um Informatik, Cyber Security, Digitalisierung, gesellschaftliches Engagement und Fotografie.
+Persönliche Webseite von Simon Rüfenacht aus Langenthal (CH) mit Schwerpunkten an der Schnittstelle von **Informatik**, **IT-Security** und **Politik/Gesellschaft**.
 
 **Live:** https://ruefenacht.net
 
-## Seiten
+## Aufbau & Sektionen
 
-- `index.html` - Startseite und Einstieg
-- `ueber-mich.html` - persoenlicher und beruflicher Hintergrund
-- `portfolio.html` - Portfolio und kuenftige Projekte
-- `kontakt.html` - Kontakt per E-Mail und LinkedIn
-- `impressum.html` - Impressum und Datenschutz
-- `404.html` - benutzerdefinierte Fehlerseite
+Die Webseite ist als fokussierte, schnelle Single-Page-Plattform (`index.html`) aufgebaut und gliedert sich in folgende Bereiche:
+
+- **Hero & Profil:** Kernbotschaft (*«Technik verstehen. Verantwortung übernehmen.»*), berufliche Einordnung, Porträt sowie OpenPGP-Fingerprint zur direkten Verifikation.
+- **Themenfelder (`#themenfelder`):** Interaktives 3-Säulen-Raster zu *Informatik*, *IT-Security* und *Politik & Gesellschaft* mit umschaltbaren Leitgedanken.
+- **Über mich (`#ueber-mich`):** Werdegang, Haltung sowie Ausgleich durch die Fotografie.
+- **Einblicke & Interessenfelder:** Übersicht laufender Themenfelder (*Lernen durch Machen*).
+- **Kontakt & OpenPGP (`#kontakt`):** Direkter E-Mail-Kontakt, Profile auf LinkedIn und GitHub sowie Kopier- und Download-Funktionen (`.asc`) für den öffentlichen OpenPGP-Schlüssel.
+- **Rechtliches & Fehlerseite:** Integrierter Dialog für Impressum & Datenschutz sowie ergänzende statische Seiten (`impressum.html`, `404.html`).
 
 ## Projektstruktur
 
 ```text
 ruefenacht.net/
-├── index.html
-├── ueber-mich.html
-├── portfolio.html
-├── kontakt.html
-├── impressum.html
-├── 404.html
-├── CNAME
+├── index.html          # Hauptseite (HTML5, Tailwind CSS & Vanilla JS)
+├── impressum.html      # Eigenständige Impressums- & Datenschutzseite
+├── 404.html            # Benutzerdefinierte Fehlerseite
+├── CNAME               # Custom Domain Konfiguration für GitHub Pages
+├── README.md           # Projektdokumentation
 └── assets/
-    ├── css/
-    │   ├── style.css
-    │   └── page-styles.css
-    ├── images/
-    │   ├── IMG_0602.JPG
-    │   ├── social-preview.jpg
-    │   ├── favicon.ico
-    │   ├── favicon-16x16.png
-    │   ├── favicon-32x32.png
-    │   ├── favicon-192x192.png
-    │   ├── favicon-512x512.png
-    │   └── apple-touch-icon.png
-    └── js/
-        └── main.js
+    └── images/
+        ├── IMG_0602.JPG
+        ├── social-preview.jpg
+        ├── favicon.ico
+        ├── favicon-16x16.png
+        ├── favicon-32x32.png
+        ├── favicon-192x192.png
+        ├── favicon-512x512.png
+        └── apple-touch-icon.png
 ```
 
-## Technik
+## Technik & Design
 
-Die Website ist bewusst als schlanke statische Website umgesetzt:
+Die Plattform folgt dem Ansatz **Privacy-by-Design** und verzichtet vollständig auf Tracking-Cookies, Analyse-Skripte oder komplexe Build-Pipelines:
 
-- HTML5
-- CSS mit Responsive Design und Dark Mode
-- Vanilla JavaScript
-- Git und GitHub fuer Versionsverwaltung
-- GitHub Pages fuer die Auslieferung
-- Cloudflare fuer Domain/DNS und Proxy
+- **HTML5 & Tailwind CSS:** Editorial-Layout mit klarem Fokus auf Typografie (*Source Serif 4*, *Inter*, *JetBrains Mono*), Weissraum und Mobile-First-Umsetzung.
+- **Dark & Light Mode:** Automatische Erkennung der Systemeinstellung (`prefers-color-scheme`) sowie manueller Umschalter mit Speicherung im `localStorage`.
+- **Vanilla JavaScript:** Interaktive Säulen-Auswahl, Zwischenablage-Funktionen, dynamischer `.asc`-Schlüssel-Download und modale Dialoge ohne externe JS-Bibliotheken.
+- **Hosting & Infrastruktur:** Versionsverwaltung via Git/GitHub, Auslieferung über **GitHub Pages** sowie DNS/TLS-Schutz über **Cloudflare**.
 
-Es werden keine JavaScript-Frameworks und kein Build-System benoetigt.
+> **Hinweis für den Produktivbetrieb:** Um externe Verbindungen zu Google Fonts vollständig zu vermeiden, können die drei Schriftarten (`Source Serif 4`, `Inter`, `JetBrains Mono`) bei Bedarf lokal als `.woff2`-Dateien unter `assets/fonts/` abgelegt und per `@font-face` eingebunden werden.
+
+## OpenPGP-Verifikation
+
+Für verschlüsselte E-Mails oder zur Prüfung von Signaturen ist mein öffentlicher OpenPGP-Schlüssel direkt auf der Webseite eingebunden:
+
+- **User-ID:** `Simon Ruefenacht <simon@ruefenacht.net>`
+- **Key-ID:** `0x186CBAB8BD26987C`
+- **Algorithmus:** Ed25519 / Cv25519
+- **Fingerprint:** `BFEE D80B 1282 26AE B1A2 DE06 186C BAB8 BD26 987C`
 
 ## Lokale Entwicklung
 
@@ -69,9 +71,9 @@ Lokalen Webserver starten:
 python3 -m http.server 8000
 ```
 
-Danach ist die Website unter `http://localhost:8000` erreichbar.
+Danach ist die Webseite unter `http://localhost:8000` erreichbar.
 
-## Arbeiten auf mehreren Geraeten
+## Arbeiten auf mehreren Geräten
 
 Vor Beginn der Arbeit den aktuellen Stand holen:
 
@@ -79,55 +81,28 @@ Vor Beginn der Arbeit den aktuellen Stand holen:
 git pull
 ```
 
-Nach Aenderungen:
+Nach Änderungen:
 
 ```bash
 git status
 git add .
-git commit -m "Beschreibung der Aenderungen"
+git commit -m "Beschreibung der Änderungen"
 git push
 ```
 
-GitHub dient dabei als zentraler Stand zwischen den verschiedenen Arbeitsgeraeten.
-
-## Design und Funktionen
-
-- Responsive Layout fuer Desktop, Tablet und Smartphone
-- Mobile Navigation
-- heller und dunkler Darstellungsmodus
-- individuelle SR-Favicons
-- Open-Graph-/Social-Preview-Bild
-- Canonical URLs und grundlegende SEO-Metadaten
-- eigene 404-Seite
-- Impressum und Datenschutzerklaerung
-
-## Social Preview
-
-Das Vorschaubild fuer geteilte Links befindet sich unter:
-
-```text
-assets/images/social-preview.jpg
-```
-
-Die HTML-Seiten referenzieren dieses Bild ueber Open Graph und Social-Card-Metadaten.
-
 ## Deployment
 
-Aenderungen am veroeffentlichten Branch werden ueber GitHub Pages bereitgestellt. Die produktive Domain lautet:
+Änderungen am veröffentlichten Branch (`main`) werden automatisch über GitHub Pages bereitgestellt. Die produktive Domain lautet:
 
 https://ruefenacht.net
 
-## Geplante Weiterentwicklung
+## Kontakt & Profile
 
-Die technische Basis der Website ist bewusst erweiterbar gehalten. Als naechste inhaltliche Schritte sind unter anderem echte Portfolio-Inhalte und ausgewaehlte Projekte vorgesehen.
-
-## Kontakt
-
-**Simon Ruefenacht**  
-Langenthal, Schweiz  
-E-Mail: simon@ruefenacht.net  
-LinkedIn: https://www.linkedin.com/in/simon-ruefenacht
+- **Simon Rüfenacht** · Langenthal, Schweiz
+- **E-Mail:** [simon@ruefenacht.net](mailto:simon@ruefenacht.net)
+- **LinkedIn:** https://www.linkedin.com/in/simon-ruefenacht
+- **GitHub:** https://github.com/simonrue
 
 ---
 
-© Simon Ruefenacht
+© Simon Rüfenacht
