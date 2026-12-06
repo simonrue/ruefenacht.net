@@ -1,4 +1,992 @@
-<!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Simon Rüfenacht | Informatik, Cyber Security & Engagement</title><meta name="description" content="Persönliche Webseite von Simon Rüfenacht aus Langenthal. Informatik, Cyber Security, Technologie und gesellschaftliches Engagement."><link rel="canonical" href="https://ruefenacht.net/"><meta property="og:type" content="website"><meta property="og:locale" content="de_CH"><meta property="og:title" content="Simon Rüfenacht | Informatik, Cyber Security & Engagement"><meta property="og:description" content="Persönliche Webseite von Simon Rüfenacht aus Langenthal. Informatik, Cyber Security, Technologie und gesellschaftliches Engagement."><meta property="og:url" content="https://ruefenacht.net/"><meta property="og:site_name" content="Simon Rüfenacht"><meta property="og:image" content="https://ruefenacht.net/assets/images/social-preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Simon Rüfenacht – Informatik, Cyber Security und Engagement"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://ruefenacht.net/assets/images/social-preview.jpg"><link rel="icon" href="./assets/images/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="./assets/images/favicon-16x16.png">
-<link rel="apple-touch-icon" sizes="180x180" href="./assets/images/apple-touch-icon.png"><link rel="stylesheet" href="./assets/css/style.css"><link rel="stylesheet" href="./assets/css/page-styles.css"></head><body><header class="site-header"><a class="brand" href="./index.html">Simon Rüfenacht</a><nav class="desktop-nav" aria-label="Hauptnavigation"><a href="./index.html">Startseite</a><a href="./ueber-mich.html">Über mich</a><a href="./portfolio.html">Portfolio</a><a href="./index.html#engagement">Engagement</a><a href="./kontakt.html">Kontakt</a></nav><div class="header-actions"><button id="theme-toggle" class="icon-button" type="button" aria-label="Farbschema wechseln">◐</button><button id="menu-toggle" class="menu-button" type="button" aria-label="Navigation öffnen" aria-expanded="false">☰</button></div></header><nav id="mobile-menu" class="mobile-menu" aria-label="Mobile Navigation"><a href="./index.html">Startseite</a><a href="./ueber-mich.html">Über mich</a><a href="./portfolio.html">Portfolio</a><a href="./index.html#engagement">Engagement</a><a href="./kontakt.html">Kontakt</a></nav><main><section class="hero"><div class="hero-layout"><div class="hero-content"><p class="eyebrow">INFORMATIK · CYBER SECURITY · ENGAGEMENT · FOTOGRAFIE</p><h1>Technik verstehen. <span>Verantwortung übernehmen.</span></h1><p class="hero-text">Ich bin Simon Rüfenacht. Technologie und Informationssicherheit gehören zu meiner beruflichen Welt. Gleichzeitig beschäftigen mich gesellschaftliche Entwicklungen und die Frage, wie wir unsere Zukunft verantwortungsvoll gestalten.</p><div class="hero-actions"><a class="button button-primary" href="./ueber-mich.html">Mehr über mich →</a><a class="button button-secondary" href="./portfolio.html">Portfolio ansehen</a></div></div><div class="hero-image"><div class="portrait-frame"><img src="./assets/images/IMG_0602.JPG" alt="Portrait von Simon Rüfenacht"></div></div></div><a class="scroll-hint" href="#about">↓ &nbsp; ENTDECKEN</a></section><section id="about" class="section about"><div><p class="eyebrow">ÜBER MICH</p><h2>Zwischen Technologie<br>und Gesellschaft.</h2></div><div class="about-text"><p>IT und Cyber Security sind meine berufliche Welt. Mich faszinieren Technologie, Digitalisierung und die Möglichkeiten, die moderne IT für Menschen und Organisationen schafft.</p><p>Gleichzeitig interessieren mich gesellschaftliche und politische Entwicklungen. Für mich gehören technologischer Fortschritt und Verantwortung zusammen.</p><a class="text-link" href="./ueber-mich.html">Mehr über mich →</a></div></section><section class="section feature-section"><p class="eyebrow">PORTFOLIO</p><h2>Erfahrungen. Arbeiten. Perspektiven.</h2><p class="feature-intro">Mein Portfolio gibt einen Einblick in Themen, Arbeiten und Erfahrungen, mit denen ich mich intensiver beschäftige.</p><a class="text-link" href="./portfolio.html">Portfolio entdecken →</a></section><section id="engagement" class="section engagement"><div><p class="eyebrow">POLITIK &amp; ENGAGEMENT</p><h2>Verantwortung endet nicht<br>bei der Technologie.</h2></div><div><p>Gesellschaftlicher Zusammenhalt, eine starke Region, moderne Infrastruktur und eine verantwortungsvolle Gestaltung unserer Zukunft sind Themen, die mir wichtig sind.</p><p>Deshalb engagiere ich mich auch ausserhalb meines beruflichen Umfelds.</p></div></section><section class="contact"><p class="eyebrow">KONTAKT</p><h2>Lass uns ins Gespräch kommen.</h2><p>Eine spannende Idee, ein gemeinsames Thema oder einfach eine Frage?</p><a class="button button-primary" href="./kontakt.html">Kontakt aufnehmen →</a></section></main><footer><div><strong>Simon Rüfenacht</strong></div><div>Langenthal · Schweiz</div><div class="footer-links"><a href="./kontakt.html">Kontakt</a><a href="https://www.linkedin.com/in/simon-ruefenacht" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="./impressum.html">Impressum &amp; Datenschutz</a></div><div class="copyright">© <span id="year"></span> Simon Rüfenacht</div></footer><script src="./assets/js/main.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="de-CH" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simon Rüfenacht | Informatik, IT-Security & Gesellschaft</title>
+  <meta name="description" content="Persönliche Webseite von Simon Rüfenacht aus Langenthal. Informatik, IT-Security, Risiko- und Sicherheitsmanagement sowie gesellschaftliches Engagement.">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts für die Vorschau (Für GitHub Pages Produktivbetrieb: lokal als .woff2 einbinden) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Source Serif 4"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            paper: {
+              bg: '#F8FAFC',
+              card: '#FFFFFF',
+              border: '#E2E8F0',
+              text: '#0F172A',
+              muted: '#475569',
+              accent: '#0E7490',
+              accentHover: '#155E75',
+              politics: '#B45309',
+            },
+            midnight: {
+              bg: '#0B1120',
+              card: '#111827',
+              border: '#1E293B',
+              text: '#F1F5F9',
+              muted: '#94A3B8',
+              accent: '#22D3EE',
+              accentHover: '#67E8F9',
+              politics: '#F59E0B',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Subtiles Raster-Muster für technischen Editorial-Charakter */
+    .editorial-grid-bg {
+      background-image: radial-gradient(rgba(14, 116, 144, 0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .dark .editorial-grid-bg {
+      background-image: radial-gradient(rgba(34, 211, 238, 0.07) 1px, transparent 1px);
+    }
+
+    h1, h2, h3, .font-serif {
+      font-feature-settings: "kern" 1, "liga" 1;
+    }
+  </style>
+
+  <!-- Verhindert Aufblitzen des falschen Farbschemas beim Laden -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    })();
+  </script>
+</head>
+<body class="bg-paper-bg text-paper-text dark:bg-midnight-bg dark:text-midnight-text font-sans antialiased selection:bg-paper-accent/20 dark:selection:bg-midnight-accent/20 transition-colors duration-200">
+
+  <!-- =====================================================================
+       1. STICKY EDITORIAL HEADER
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 w-full bg-paper-bg/90 dark:bg-midnight-bg/90 backdrop-blur-md border-b border-paper-border dark:border-midnight-border">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+      
+      <!-- Wortmarke & Domain-Tag -->
+      <div class="flex items-center gap-3">
+        <a href="#" class="font-serif font-bold text-xl sm:text-2xl tracking-tight text-paper-text dark:text-midnight-text hover:opacity-85 transition-opacity">
+          Simon Rüfenacht
+        </a>
+        <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-mono font-medium bg-slate-200/70 dark:bg-slate-800/80 text-paper-muted dark:text-midnight-muted border border-paper-border dark:border-midnight-border">
+          <span class="w-1.5 h-1.5 rounded-full bg-paper-accent dark:bg-midnight-accent"></span>
+          ruefenacht.net
+        </span>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Hauptnavigation" class="hidden md:flex items-center gap-7 text-sm font-medium text-paper-muted dark:text-midnight-muted">
+        <a href="#ueber-mich" class="hover:text-paper-accent dark:hover:text-midnight-accent transition-colors">Über mich</a>
+        <a href="#themenfelder" class="hover:text-paper-accent dark:hover:text-midnight-accent transition-colors">Themenfelder</a>
+        <a href="#kontakt" class="hover:text-paper-accent dark:hover:text-midnight-accent transition-colors">Kontakt</a>
+      </nav>
+
+      <!-- Header Actions (Theme Toggle & Mobile Menu) -->
+      <div class="flex items-center gap-2">
+        <button id="theme-toggle" type="button" aria-label="Farbschema wechseln" title="Dark / Light Mode umschalten"
+          class="p-2.5 rounded-lg border border-paper-border dark:border-midnight-border bg-paper-card dark:bg-midnight-card text-paper-muted dark:text-midnight-muted hover:text-paper-text dark:hover:text-midnight-text hover:border-slate-300 dark:hover:border-slate-700 transition-all cursor-pointer">
+          <!-- Sonne (im Dark Mode sichtbar) -->
+          <svg class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- Mond (im Light Mode sichtbar) -->
+          <svg class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Menü öffnen" aria-expanded="false"
+          class="md:hidden p-2.5 rounded-lg border border-paper-border dark:border-midnight-border bg-paper-card dark:bg-midnight-card text-paper-text dark:text-midnight-text">
+          <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-paper-border dark:border-midnight-border bg-paper-card dark:bg-midnight-card px-4 py-4 space-y-2">
+      <a href="#ueber-mich" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800/70">Über mich</a>
+      <a href="#themenfelder" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800/70">Themenfelder</a>
+      <a href="#kontakt" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800/70">Kontakt</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         2. HERO-BEREICH (ASYMMETRISCHES EDITORIAL SPLIT-GRID)
+         ===================================================================== -->
+    <section class="relative editorial-grid-bg border-b border-paper-border dark:border-midnight-border">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          
+          <!-- Linke Spalte: Positionierung & Kernbotschaft (7 Spalten) -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-paper-card dark:bg-midnight-card border border-paper-border dark:border-midnight-border shadow-xs">
+              <span class="font-mono text-[11px] sm:text-xs font-medium tracking-wider uppercase text-paper-accent dark:text-midnight-accent">
+                Informatiker (FA) · Dipl. Head of IT Security &amp; Risk Management NDS HF
+              </span>
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.4rem] font-bold tracking-tight leading-[1.12] text-paper-text dark:text-midnight-text">
+              Technik verstehen.<br>
+              <span class="text-paper-accent dark:text-midnight-accent">Verantwortung übernehmen.</span>
+            </h1>
+
+            <p class="text-lg sm:text-xl text-paper-muted dark:text-midnight-muted leading-relaxed max-w-2xl">
+              Ich bin Simon Rüfenacht aus Langenthal. Als angestellter Fachspezialist in den Bereichen <strong class="font-semibold text-paper-text dark:text-midnight-text">Informatik</strong> und <strong class="font-semibold text-paper-text dark:text-midnight-text">IT-Security</strong> beschäftige ich mich beruflich mit der Zuverlässigkeit und Sicherheit digitaler Systeme – und privat mit gesellschaftlichen Entwicklungen und der Frage, wie wir unsere Zukunft verantwortungsvoll gestalten.
+            </p>
+
+            <!-- Primäre & Sekundäre CTAs -->
+            <div class="flex flex-wrap items-center gap-3.5 pt-2">
+              <a href="#ueber-mich" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg font-medium text-sm sm:text-base bg-paper-accent hover:bg-paper-accentHover dark:bg-midnight-accent dark:hover:bg-midnight-accentHover text-white dark:text-slate-950 shadow-sm transition-all">
+                Über mich
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+                </svg>
+              </a>
+              <a href="#kontakt" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg font-medium text-sm sm:text-base bg-paper-card dark:bg-midnight-card text-paper-text dark:text-midnight-text border border-paper-border dark:border-midnight-border hover:border-slate-400 dark:hover:border-slate-600 transition-all">
+                Kontakt &amp; PGP
+              </a>
+            </div>
+
+            <!-- Dezenter Kontext-Hinweis -->
+            <div class="pt-6 border-t border-paper-border dark:border-midnight-border flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-mono text-paper-muted dark:text-midnight-muted">
+              <span class="inline-flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-paper-accent dark:bg-midnight-accent"></span>
+                Persönliche Plattform · Private Ansichten
+              </span>
+              <span>Langenthal, BE · Schweiz</span>
+            </div>
+          </div>
+
+          <!-- Rechte Spalte: Editorial Porträt-Rahmen & PGP-Verifikation (5 Spalten) -->
+          <div class="lg:col-span-5 flex flex-col items-center lg:items-end gap-4">
+            <figure class="w-full max-w-sm bg-paper-card dark:bg-midnight-card p-3 rounded-2xl border border-paper-border dark:border-midnight-border shadow-sm">
+              <div class="relative aspect-[4/5] w-full overflow-hidden rounded-xl bg-slate-900">
+                <!-- Verwendet das bestehende Porträtfoto auf GitHub Pages; fällt in der Vorschau sauber auf ein SVG-Monogramm zurück -->
+                <img 
+                  id="portrait-img"
+                  src="./assets/images/IMG_0602.JPG" 
+                  alt="Porträt von Simon Rüfenacht" 
+                  class="w-full h-full object-cover object-center grayscale-[12%] contrast-[1.03]"
+                  onerror="this.style.display='none'; document.getElementById('portrait-fallback').classList.remove('hidden');"
+                >
+                <!-- Sauberer SVG-Fallback falls ./assets/images/IMG_0602.JPG lokal nicht vorhanden ist -->
+                <div id="portrait-fallback" class="hidden w-full h-full flex flex-col items-center justify-center p-8 text-center bg-gradient-to-br from-slate-800 via-slate-900 to-slate-950">
+                  <div class="w-20 h-20 rounded-2xl border border-cyan-500/30 bg-cyan-500/10 flex items-center justify-center mb-4">
+                    <span class="font-serif text-2xl font-bold text-cyan-400 tracking-wider">SR</span>
+                  </div>
+                  <p class="font-serif text-lg font-semibold text-slate-100">Simon Rüfenacht</p>
+                  <p class="font-mono text-xs text-slate-400 mt-1">Langenthal · Schweiz</p>
+                </div>
+
+                <!-- Dezentes Editorial-Overlay unten -->
+                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/85 via-slate-950/35 to-transparent p-4 pt-12">
+                  <div class="flex items-center justify-between text-white">
+                    <div>
+                      <p class="font-serif font-semibold text-sm">Simon Rüfenacht</p>
+                      <p class="font-mono text-[11px] text-slate-300">Langenthal · Schweiz</p>
+                    </div>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-mono uppercase tracking-wider bg-white/15 backdrop-blur-sm border border-white/20">
+                      Profil
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <figcaption class="mt-2.5 px-1 flex items-center justify-between text-[11px] font-mono text-paper-muted dark:text-midnight-muted">
+                <span>IT · Security · Gesellschaft</span>
+                <span>CH</span>
+              </figcaption>
+            </figure>
+
+            <!-- Kompakte OpenPGP Verifikationskarte unter dem Porträt -->
+            <div class="w-full max-w-sm p-3.5 rounded-xl bg-paper-card dark:bg-midnight-card border border-paper-border dark:border-midnight-border shadow-xs">
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <span class="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wider font-semibold text-paper-accent dark:text-midnight-accent">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                  </svg>
+                  OpenPGP · Ed25519
+                </span>
+                <button type="button" onclick="copyFingerprint()"
+                  class="px-2 py-0.5 rounded text-[10px] font-mono font-medium bg-paper-bg dark:bg-midnight-bg text-paper-text dark:text-midnight-text border border-paper-border dark:border-midnight-border hover:border-paper-accent dark:hover:border-midnight-accent transition-colors cursor-pointer"
+                  title="OpenPGP-Fingerprint kopieren">
+                  Kopieren
+                </button>
+              </div>
+              <p class="font-mono text-[11px] leading-relaxed text-paper-text dark:text-midnight-text tracking-wide select-all">
+                BFEE D80B 1282 26AE B1A2<br>
+                DE06 186C BAB8 BD26 987C
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. DIE DREI SÄULEN (INTERAKTIVES 3-SPALTEN-GRID)
+         ===================================================================== -->
+    <section id="themenfelder" class="py-16 sm:py-24 border-b border-paper-border dark:border-midnight-border">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-3xl mb-12">
+          <p class="font-mono text-xs uppercase tracking-widest text-paper-accent dark:text-midnight-accent mb-2">
+            THEMENFELDER &amp; PERSPEKTIVEN
+          </p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-paper-text dark:text-midnight-text">
+            Drei Bereiche, die zusammengehören.
+          </h2>
+          <p class="mt-3 text-base sm:text-lg text-paper-muted dark:text-midnight-muted">
+            Technologischer Fortschritt entfaltet seinen Wert erst dann, wenn Systeme verlässlich funktionieren, sicher betrieben werden und im Einklang mit gesellschaftlicher Verantwortung stehen.
+          </p>
+        </div>
+
+        <!-- 3-Spalten-Karten -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          
+          <!-- Säule 01: Informatik -->
+          <button type="button" onclick="selectPillar('informatik')" id="pillar-card-informatik"
+            class="pillar-card text-left p-6 sm:p-7 rounded-2xl bg-paper-card dark:bg-midnight-card border-2 border-paper-accent dark:border-midnight-accent transition-all flex flex-col justify-between shadow-xs cursor-pointer">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800 text-paper-accent dark:text-midnight-accent">
+                  01 · INFORMATIK
+                </span>
+                <span class="font-mono text-xs text-paper-accent dark:text-midnight-accent">
+                  Leitgedanke ↓
+                </span>
+              </div>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-paper-text dark:text-midnight-text mb-3">
+                Technologie verstehen.
+              </h3>
+              <p class="text-sm sm:text-base text-paper-muted dark:text-midnight-muted leading-relaxed">
+                Informatik ist für mich mehr als die reine Anwendung von Werkzeugen. Mich interessiert, was hinter digitalen Systemen passiert, wie sie zusammenspielen und wie daraus verlässliche Lösungen entstehen.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-paper-border dark:border-midnight-border flex flex-wrap gap-2 font-mono text-[11px] text-paper-muted dark:text-midnight-muted">
+              <span>#Systemtechnik</span>
+              <span>#Infrastruktur</span>
+              <span>#Architektur</span>
+            </div>
+          </button>
+
+          <!-- Säule 02: IT-Security -->
+          <button type="button" onclick="selectPillar('security')" id="pillar-card-security"
+            class="pillar-card text-left p-6 sm:p-7 rounded-2xl bg-paper-card dark:bg-midnight-card border border-paper-border dark:border-midnight-border hover:border-paper-accent dark:hover:border-midnight-accent transition-all flex flex-col justify-between shadow-xs cursor-pointer">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800 text-paper-accent dark:text-midnight-accent">
+                  02 · IT-SECURITY
+                </span>
+                <span class="font-mono text-xs text-paper-muted dark:text-midnight-muted">
+                  Leitgedanke ↓
+                </span>
+              </div>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-paper-text dark:text-midnight-text mb-3">
+                Sicherheit als Grundlage.
+              </h3>
+              <p class="text-sm sm:text-base text-paper-muted dark:text-midnight-muted leading-relaxed">
+                Je stärker Alltag und Arbeitswelt von digitalen Systemen abhängen, desto zentraler wird Informationssicherheit. Cyber Security verbindet für mich Technologie, Risikobewusstsein und Verantwortung.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-paper-border dark:border-midnight-border flex flex-wrap gap-2 font-mono text-[11px] text-paper-muted dark:text-midnight-muted">
+              <span>#InfoSec</span>
+              <span>#RiskManagement</span>
+              <span>#Resilienz</span>
+            </div>
+          </button>
+
+          <!-- Säule 03: Politik & Gesellschaft -->
+          <button type="button" onclick="selectPillar('gesellschaft')" id="pillar-card-gesellschaft"
+            class="pillar-card text-left p-6 sm:p-7 rounded-2xl bg-paper-card dark:bg-midnight-card border border-paper-border dark:border-midnight-border hover:border-paper-politics dark:hover:border-midnight-politics transition-all flex flex-col justify-between shadow-xs cursor-pointer">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded bg-amber-50 dark:bg-amber-950/50 text-paper-politics dark:text-midnight-politics">
+                  03 · POLITIK &amp; GESELLSCHAFT
+                </span>
+                <span class="font-mono text-xs text-paper-muted dark:text-midnight-muted">
+                  Leitgedanke ↓
+                </span>
+              </div>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-paper-text dark:text-midnight-text mb-3">
+                Nicht nur digital denken.
+              </h3>
+              <p class="text-sm sm:text-base text-paper-muted dark:text-midnight-muted leading-relaxed">
+                Technologie findet nie losgelöst von der Gesellschaft statt. Gesellschaftlicher Zusammenhalt, eine starke Region, moderne Infrastruktur und eine verantwortungsvolle Zukunftsgestaltung liegen mir am Herzen.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-paper-border dark:border-midnight-border flex flex-wrap gap-2 font-mono text-[11px] text-paper-muted dark:text-midnight-muted">
+              <span>#Gesellschaft</span>
+              <span>#Langenthal</span>
+              <span>#Zukunft</span>
+            </div>
+          </button>
+
+        </div>
+
+        <!-- Interaktives Leitgedanken-Panel (Verbindet die Säulen mit konkreter Haltung) -->
+        <div id="pillar-detail-panel" class="mt-6 p-6 sm:p-8 rounded-2xl bg-paper-card dark:bg-midnight-card border border-paper-border dark:border-midnight-border transition-all">
+          <div class="flex flex-col md:flex-row md:items-start justify-between gap-6">
+            <div class="space-y-2 max-w-3xl">
+              <span id="detail-badge" class="font-mono text-xs uppercase tracking-wider font-semibold text-paper-accent dark:text-midnight-accent">
+                VERTIEFUNG · 01 INFORMATIK
+              </span>
+              <h4 id="detail-title" class="font-serif text-xl sm:text-2xl font-bold text-paper-text dark:text-midnight-text">
+                Nachvollziehbare Systeme statt unnötiger Komplexität
+              </h4>
+              <p id="detail-text" class="text-sm sm:text-base text-paper-muted dark:text-midnight-muted leading-relaxed">
+                Moderne IT-Infrastrukturen sind oft hochgradig vernetzt. Gute Systemarchitektur zeichnet sich für mich dadurch aus, dass Abhängigkeiten bewusst gewählt, Prozesse sauber dokumentiert und Lösungen langfristig wartbar bleiben.
+              </p>
+            </div>
+            <div class="shrink-0 flex md:flex-col gap-2 font-mono text-xs">
+              <span class="px-3 py-1.5 rounded-lg bg-paper-bg dark:bg-midnight-bg border border-paper-border dark:border-midnight-border text-paper-muted dark:text-midnight-muted">
+                Klicke auf eine Säule zum Wechseln
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. PROFIL, WERDEGANG & HALTUNG
+         ===================================================================== -->
+    <section id="ueber-mich" class="py-16 sm:py-24 border-b border-paper-border dark:border-midnight-border bg-slate-100/50 dark:bg-slate-900/30">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          
+          <!-- Linke Spalte: Editorial Überschrift & Kurzprofil (5 Spalten) -->
+          <div class="lg:col-span-5 space-y-5">
+            <p class="font-mono text-xs uppercase tracking-widest text-paper-accent dark:text-midnight-accent">
+              ÜBER MICH &amp; HALTUNG
+            </p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-paper-text dark:text-midnight-text leading-tight">
+              Zwischen digitaler Welt und Gesellschaft.
+            </h2>
+            <p class="text-base text-paper-muted dark:text-midnight-muted leading-relaxed">
+              Aufgewachsen und verwurzelt in Langenthal (BE), verbindet mein Alltag fundierte technische Praxis mit dem Blick für das gesellschaftliche Ganze.
+            </p>
+
+            <!-- Eckdaten-Karte -->
+            <div class="p-5 rounded-xl bg-paper-card dark:bg-midnight-card border border-paper-border dark:border-midnight-border space-y-3 text-sm">
+              <div class="flex justify-between gap-4 pb-2.5 border-b border-paper-border dark:border-midnight-border">
+                <span class="font-mono text-xs text-paper-muted dark:text-midnight-muted">Wohnort</span>
+                <span class="font-medium text-paper-text dark:text-midnight-text">Langenthal, Schweiz</span>
+              </div>
+              <div class="flex justify-between gap-4 pb-2.5 border-b border-paper-border dark:border-midnight-border">
+                <span class="font-mono text-xs text-paper-muted dark:text-midnight-muted">Tätigkeit</span>
+                <span class="font-medium text-paper-text dark:text-midnight-text text-right">Informatik &amp; IT-Security (Angestellt)</span>
+              </div>
+              <div class="flex justify-between gap-4">
+                <span class="font-mono text-xs text-paper-muted dark:text-midnight-muted">Ausbildung</span>
+                <span class="font-medium text-paper-text dark:text-midnight-text text-right">Informatiker (FA) · NDS HF IT Security</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rechte Spalte: Narrative & Stationen (7 Spalten) -->
+          <div class="lg:col-span-7 space-y-8">
+            <div class="space-y-4 text-base sm:text-[17px] text-paper-muted dark:text-midnight-muted leading-relaxed">
+              <p>
+                Technologie begleitet mich nicht nur in meiner beruflichen Tätigkeit als <strong class="font-semibold text-paper-text dark:text-midnight-text">Informatiker (FA)</strong> und <strong class="font-semibold text-paper-text dark:text-midnight-text">Dipl. Head of IT Security &amp; Risk Management NDS HF</strong>. Mich fasziniert, wie digitale Systeme funktionieren, wie sie miteinander zusammenspielen und wie wir sie sicher und sinnvoll einsetzen können.
+              </p>
+              <p>
+                Dabei interessiert mich nicht allein die technische Ebene. Mit der zunehmenden Digitalisierung wachsen auch die Anforderungen an Informationssicherheit, Risikomanagement und einen bewussten Umgang mit Technologie.
+              </p>
+              <p>
+                Gleichzeitig ist mir der Blick über die Informatik hinaus wichtig. Politische und gesellschaftliche Entwicklungen, eine starke Region und die Frage, wie wir unsere gemeinsame Zukunft gestalten, beschäftigen mich ebenso. Einen bewussten Ausgleich zur technischen Welt finde ich zudem in der <strong class="font-semibold text-paper-text dark:text-midnight-text">Fotografie</strong> – sie schärft den Blick dafür, hinzusehen und Perspektiven zu wechseln.
+              </p>
+            </div>
+
+            <!-- 3 Strukturierte Fokus-Blöcke -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+              <div class="p-4 rounded-xl bg-paper-card dark:bg-midnight-card border border-paper-border dark:border-midnight-border">
+                <span class="font-mono text-[11px] font-semibold text-paper-accent dark:text-midnight-accent">BERUF &amp; PRAXIS</span>
+                <p class="font-serif font-bold text-base text-paper-text dark:text-midnight-text mt-1">IT-Security &amp; Risiko</p>
+                <p class="text-xs text-paper-muted dark:text-midnight-muted mt-1.5 leading-relaxed">
+                  Schutz von Systemen, Risikobeurteilung und nachhaltige Sicherheitsarchitekturen im Unternehmensalltag.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-xl bg-paper-card dark:bg-midnight-card border border-paper-border dark:border-midnight-border">
+                <span class="font-mono text-[11px] font-semibold text-paper-politics dark:text-midnight-politics">ENGAGEMENT</span>
+                <p class="font-serif font-bold text-base text-paper-text dark:text-midnight-text mt-1">Region &amp; Politik</p>
+                <p class="text-xs text-paper-muted dark:text-midnight-muted mt-1.5 leading-relaxed">
+                  Interesse an gesellschaftlichen Fragestellungen, digitaler Souveränität und regionaler Entwicklung.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-xl bg-paper-card dark:bg-midnight-card border border-paper-border dark:border-midnight-border">
+                <span class="font-mono text-[11px] font-semibold text-paper-accent dark:text-midnight-accent">AUSGLEICH</span>
+                <p class="font-serif font-bold text-base text-paper-text dark:text-midnight-text mt-1">Fotografie</p>
+                <p class="text-xs text-paper-muted dark:text-midnight-muted mt-1.5 leading-relaxed">
+                  Bewusstes Beobachten, Blickwinkel verändern und Momente jenseits des Bildschirms festhalten.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. EINBLICKE & INTERESSENFELDER
+         ===================================================================== -->
+    <section class="py-16 sm:py-24 border-b border-paper-border dark:border-midnight-border">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div class="max-w-2xl">
+            <p class="font-mono text-xs uppercase tracking-widest text-paper-accent dark:text-midnight-accent mb-2">
+              EINBLICKE &amp; INTERESSENFELDER
+            </p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-paper-text dark:text-midnight-text">
+              Lernen durch Machen.
+            </h2>
+            <p class="mt-3 text-base text-paper-muted dark:text-midnight-muted leading-relaxed">
+              Technologie verstehe ich am liebsten, indem ich mich vertieft damit auseinandersetze, Dinge ausprobiere und Zusammenhänge hinterfrage. Dieser Bereich wächst schrittweise mit eigenen Notizen und technischen Projekten.
+            </p>
+          </div>
+          <span class="self-start md:self-end inline-flex items-center gap-2 px-3 py-1.5 rounded-lg font-mono text-xs bg-slate-100 dark:bg-slate-800/80 text-paper-muted dark:text-midnight-muted border border-paper-border dark:border-midnight-border">
+            <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+            Bereich im Aufbau
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-6 rounded-2xl bg-paper-card dark:bg-midnight-card border border-paper-border dark:border-midnight-border flex flex-col justify-between">
+            <div>
+              <span class="font-mono text-xs text-paper-muted dark:text-midnight-muted">THEMENFELD 01</span>
+              <h3 class="font-serif text-xl font-bold text-paper-text dark:text-midnight-text mt-2">
+                Systeme &amp; Infrastruktur
+              </h3>
+              <p class="text-sm text-paper-muted dark:text-midnight-muted mt-2 leading-relaxed">
+                Eigene Experimente mit Web-Technologien, statischen Architekturen (wie dieser Plattform auf GitHub Pages) und automatisierten Abläufen.
+              </p>
+            </div>
+            <div class="mt-6 pt-3 border-t border-paper-border dark:border-midnight-border font-mono text-[11px] text-paper-accent dark:text-midnight-accent">
+              Status: Laufende Dokumentation
+            </div>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-paper-card dark:bg-midnight-card border border-paper-border dark:border-midnight-border flex flex-col justify-between">
+            <div>
+              <span class="font-mono text-xs text-paper-muted dark:text-midnight-muted">THEMENFELD 02</span>
+              <h3 class="font-serif text-xl font-bold text-paper-text dark:text-midnight-text mt-2">
+                Informationssicherheit &amp; Privacy
+              </h3>
+              <p class="text-sm text-paper-muted dark:text-midnight-muted mt-2 leading-relaxed">
+                Praktische Umsetzung von Privacy-by-Design, kryptografischen Grundlagen und sicherer digitaler Kommunikation im Alltag.
+              </p>
+            </div>
+            <div class="mt-6 pt-3 border-t border-paper-border dark:border-midnight-border font-mono text-[11px] text-paper-accent dark:text-midnight-accent">
+              Status: Laufende Dokumentation
+            </div>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-paper-card dark:bg-midnight-card border border-paper-border dark:border-midnight-border flex flex-col justify-between">
+            <div>
+              <span class="font-mono text-xs text-paper-muted dark:text-midnight-muted">THEMENFELD 03</span>
+              <h3 class="font-serif text-xl font-bold text-paper-text dark:text-midnight-text mt-2">
+                Digitalisierung &amp; Gesellschaft
+              </h3>
+              <p class="text-sm text-paper-muted dark:text-midnight-muted mt-2 leading-relaxed">
+                Beobachtungen an der Schnittstelle von technischer Machbarkeit, gesellschaftlicher Akzeptanz und politischer Verantwortung.
+              </p>
+            </div>
+            <div class="mt-6 pt-3 border-t border-paper-border dark:border-midnight-border font-mono text-[11px] text-paper-politics dark:text-midnight-politics">
+              Status: Laufende Dokumentation
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. KONTAKT, VERNETZUNG & VERIFIZIERTE OPENPGP-KOMMUNIKATION
+         ===================================================================== -->
+    <section id="kontakt" class="py-16 sm:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-2xl mb-12">
+          <p class="font-mono text-xs uppercase tracking-widest text-paper-accent dark:text-midnight-accent mb-2">
+            KONTAKT &amp; AUSTAUSCH
+          </p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-paper-text dark:text-midnight-text">
+            Lass uns ins Gespräch kommen.
+          </h2>
+          <p class="mt-3 text-base text-paper-muted dark:text-midnight-muted">
+            Eine spannende Idee, ein gemeinsames Thema oder einfach eine Frage? Ich freue mich über eine unkomplizierte Nachricht per E-Mail – auf Wunsch auch OpenPGP-verschlüsselt – oder eine Vernetzung auf LinkedIn und GitHub.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          
+          <!-- Linke Karte: Direkter Kontakt & Profile (6 Spalten) -->
+          <div class="lg:col-span-6 p-6 sm:p-8 rounded-2xl bg-paper-card dark:bg-midnight-card border border-paper-border dark:border-midnight-border flex flex-col justify-between space-y-8">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-paper-muted dark:text-midnight-muted">
+                DIREKT PER E-MAIL
+              </span>
+              <div class="mt-3 flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 rounded-xl bg-paper-bg dark:bg-midnight-bg border border-paper-border dark:border-midnight-border">
+                <div>
+                  <p class="text-xs font-mono text-paper-muted dark:text-midnight-muted">E-Mail-Adresse</p>
+                  <a href="mailto:simon@ruefenacht.net" class="font-serif text-xl sm:text-2xl font-bold text-paper-accent dark:text-midnight-accent hover:underline">
+                    simon@ruefenacht.net
+                  </a>
+                </div>
+                <button type="button" onclick="copyText('simon@ruefenacht.net', 'E-Mail-Adresse kopiert')"
+                  class="self-start sm:self-center px-3.5 py-2 rounded-lg text-xs font-mono font-medium bg-paper-card dark:bg-midnight-card border border-paper-border dark:border-midnight-border hover:border-paper-accent dark:hover:border-midnight-accent transition-colors cursor-pointer">
+                  Adresse kopieren
+                </button>
+              </div>
+            </div>
+
+            <!-- Vernetzung & Profile -->
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-paper-muted dark:text-midnight-muted block mb-3">
+                VERNETZUNG &amp; PROFILE
+              </span>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <a href="https://www.linkedin.com/in/simon-ruefenacht" target="_blank" rel="noopener noreferrer"
+                  class="p-4 rounded-xl bg-paper-bg dark:bg-midnight-bg border border-paper-border dark:border-midnight-border hover:border-paper-accent dark:hover:border-midnight-accent transition-colors">
+                  <div class="flex items-center justify-between">
+                    <p class="font-semibold text-sm text-paper-text dark:text-midnight-text">LinkedIn</p>
+                    <span class="font-mono text-xs text-paper-accent dark:text-midnight-accent">↗</span>
+                  </div>
+                  <p class="font-mono text-[11px] text-paper-muted dark:text-midnight-muted mt-1">/in/simon-ruefenacht</p>
+                </a>
+
+                <a href="https://github.com/simonrue" target="_blank" rel="noopener noreferrer"
+                  class="p-4 rounded-xl bg-paper-bg dark:bg-midnight-bg border border-paper-border dark:border-midnight-border hover:border-paper-accent dark:hover:border-midnight-accent transition-colors">
+                  <div class="flex items-center justify-between">
+                    <p class="font-semibold text-sm text-paper-text dark:text-midnight-text">GitHub</p>
+                    <span class="font-mono text-xs text-paper-accent dark:text-midnight-accent">↗</span>
+                  </div>
+                  <p class="font-mono text-[11px] text-paper-muted dark:text-midnight-muted mt-1">github.com/simonrue</p>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rechte Karte: Verifizierter OpenPGP Public Key (6 Spalten) -->
+          <div class="lg:col-span-6 p-6 sm:p-8 rounded-2xl bg-paper-card dark:bg-midnight-card border border-paper-border dark:border-midnight-border flex flex-col justify-between space-y-5">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="font-mono text-xs uppercase tracking-wider text-paper-accent dark:text-midnight-accent font-semibold">
+                  VERSCHLÜSSELTE KOMMUNIKATION
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-[11px] font-mono font-medium bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border border-emerald-500/25">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                  Ed25519 / Cv25519
+                </span>
+              </div>
+
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-paper-text dark:text-midnight-text">
+                OpenPGP Public Key
+              </h3>
+              <p class="text-xs sm:text-sm text-paper-muted dark:text-midnight-muted mt-1.5 leading-relaxed">
+                Für vertrauliche E-Mails oder zur Signaturprüfung kannst du meinen öffentlichen OpenPGP-Schlüssel direkt herunterladen oder über den Fingerprint verifizieren.
+              </p>
+
+              <!-- Metadaten-Grid -->
+              <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-mono">
+                <div class="p-2.5 rounded-lg bg-paper-bg dark:bg-midnight-bg border border-paper-border dark:border-midnight-border">
+                  <span class="block text-[10px] text-paper-muted dark:text-midnight-muted">KEY-ID</span>
+                  <span class="text-paper-text dark:text-midnight-text font-medium select-all">0x186CBAB8BD26987C</span>
+                </div>
+                <div class="p-2.5 rounded-lg bg-paper-bg dark:bg-midnight-bg border border-paper-border dark:border-midnight-border">
+                  <span class="block text-[10px] text-paper-muted dark:text-midnight-muted">USER-ID</span>
+                  <span class="text-paper-text dark:text-midnight-text font-medium truncate block">Simon Ruefenacht &lt;simon@ruefenacht.net&gt;</span>
+                </div>
+              </div>
+
+              <!-- Fingerprint Box -->
+              <div class="mt-3 p-3.5 rounded-xl bg-slate-950 text-slate-200 font-mono text-xs border border-slate-800">
+                <div class="flex items-center justify-between text-[10px] text-cyan-400 mb-1">
+                  <span>OPENPGP FINGERPRINT</span>
+                  <span>VERIFIZIERT</span>
+                </div>
+                <p class="tracking-wider text-slate-100 select-all">
+                  BFEE D80B 1282 26AE B1A2<br>
+                  DE06 186C BAB8 BD26 987C
+                </p>
+              </div>
+            </div>
+
+            <!-- 3 Interaktive Schlüssel-Aktionen -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-1">
+              <button type="button" onclick="copyFingerprint()"
+                class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg text-xs font-mono font-medium bg-paper-bg dark:bg-midnight-bg text-paper-text dark:text-midnight-text border border-paper-border dark:border-midnight-border hover:border-paper-accent dark:hover:border-midnight-accent transition-colors cursor-pointer">
+                Fingerprint kopieren
+              </button>
+
+              <button type="button" onclick="downloadPublicKey()"
+                class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg text-xs font-mono font-medium bg-paper-accent hover:bg-paper-accentHover dark:bg-midnight-accent dark:hover:bg-midnight-accentHover text-white dark:text-slate-950 transition-colors cursor-pointer">
+                Key (.asc) laden
+              </button>
+
+              <button type="button" onclick="openPgpKeyModal()"
+                class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg text-xs font-mono font-medium bg-paper-bg dark:bg-midnight-bg text-paper-text dark:text-midnight-text border border-paper-border dark:border-midnight-border hover:border-paper-accent dark:hover:border-midnight-accent transition-colors cursor-pointer">
+                Public Key Block
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       7. FOOTER (ABGESTIMMT AUF DEIN BESTEHENDES IMPRESSUM)
+       ===================================================================== -->
+  <footer class="border-t border-paper-border dark:border-midnight-border bg-paper-card dark:bg-midnight-card py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <div class="space-y-1">
+        <p class="font-serif font-bold text-base text-paper-text dark:text-midnight-text">
+          Simon Rüfenacht · Langenthal · Schweiz
+        </p>
+        <p class="font-mono text-xs text-paper-muted dark:text-midnight-muted">
+          Statische Webseite · Keine Tracking-Cookies · Bereitstellung über GitHub Pages &amp; Cloudflare
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-5 text-xs font-mono text-paper-muted dark:text-midnight-muted">
+        <a href="https://www.linkedin.com/in/simon-ruefenacht" target="_blank" rel="noopener noreferrer" class="hover:text-paper-accent dark:hover:text-midnight-accent transition-colors">
+          LinkedIn
+        </a>
+        <a href="https://github.com/simonrue" target="_blank" rel="noopener noreferrer" class="hover:text-paper-accent dark:hover:text-midnight-accent transition-colors">
+          GitHub
+        </a>
+        <a href="./impressum.html" onclick="event.preventDefault(); openLegalModal();" class="hover:text-paper-accent dark:hover:text-midnight-accent transition-colors">
+          Impressum &amp; Datenschutz
+        </a>
+        <span>© <span id="current-year">2026</span> Simon Rüfenacht</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODAL: PGP-PLATZHALTER & IMPRESSUM/DATENSCHUTZ
+       ===================================================================== -->
+  <div id="info-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/70 backdrop-blur-xs p-4" role="dialog" aria-modal="true">
+    <div class="w-full max-w-2xl bg-paper-card dark:bg-midnight-card rounded-2xl border border-paper-border dark:border-midnight-border shadow-2xl overflow-hidden">
+      <div class="px-6 py-4 border-b border-paper-border dark:border-midnight-border flex items-center justify-between">
+        <h3 id="info-modal-title" class="font-mono text-sm font-semibold text-paper-text dark:text-midnight-text">
+          Titel
+        </h3>
+        <button type="button" onclick="closeInfoModal()" aria-label="Dialog schliessen"
+          class="p-1.5 rounded-lg text-paper-muted dark:text-midnight-muted hover:text-paper-text dark:hover:text-midnight-text cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div id="info-modal-content" class="p-6 max-h-[75vh] overflow-y-auto">
+        <!-- Dynamischer Inhalt -->
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       TOAST BENACHRICHTIGUNG
+       ===================================================================== -->
+  <div id="toast" role="status" aria-live="polite"
+    class="fixed bottom-5 right-5 z-50 translate-y-20 opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2.5 px-4 py-3 rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 font-mono text-xs shadow-lg border border-slate-700 dark:border-slate-300">
+    <span class="w-2 h-2 rounded-full bg-emerald-400 dark:bg-emerald-600"></span>
+    <span id="toast-message">In die Zwischenablage kopiert</span>
+  </div>
+
+  <!-- =====================================================================
+       JAVASCRIPT LOGIK
+       ===================================================================== -->
+  <script>
+    // Echter öffentlicher OpenPGP-Schlüssel & Metadaten von Simon Rüfenacht
+    const PGP_FINGERPRINT = 'BFEE D80B 1282 26AE B1A2 DE06 186C BAB8 BD26 987C';
+    const PGP_PUBLIC_KEY = `-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+mDMEaxU1txYJKwYBBAHaRw8BAQdA2ZKpnNStpKC0VwPAlMar0+mp5NKKuvmUAzfm
+4LVDMJa0J1NpbW9uIFJ1ZWZlbmFjaHQgPHNpbW9uQHJ1ZWZlbmFjaHQubmV0Poiy
+BBMWCgBaFiEEv+7YCxKCJq6xot4GGGy6uL0mmHwFAmsVNbcbFIAAAAAABAAObWFu
+dTIsMi41KzEuMTIsMCwzAhsDBQkHhh7BBQsJCAcCBhUKCQgLAgQWAgMBAh4BAheA
+AAoJEBhsuri9Jph8QI8BAIwJIp4ytm30Pbi4URRrndKy0kCyk8HWsPnmHfJLh8Oa
+AQCslJVIRDVOZgMgWV+RYtOuWiQGCM5x6mVX46tK/sabAbg4BGsVNbcSCisGAQQB
+l1UBBQEBB0C4nNJ7rezDOHl7HD6vG6YHx6IwC8FUfe5QY4VEDDRZCAMBCAeImgQY
+FgoAQhYhBL/u2AsSgiausaLeBhhsuri9Jph8BQJrFTW3GxSAAAAAAAQADm1hbnUy
+LDIuNSsxLjEyLDAsMwIbDAUJB4YewQAKCRAYbLq4vSaYfGK+AQCCIpP7ccvv1NzX
+0LM7XjKuafc6qr0vl4wioobLeGJObAEAnJDvamVdlhiVkZAnrWmFtjpIrlC0GQ1I
+ITIFI9bjxQY=
+=kMA3
+-----END PGP PUBLIC KEY BLOCK-----`;
+
+    // 1. Interaktive Vertiefungs-Texte für die 3 Säulen
+    const pillarDetails = {
+      informatik: {
+        badge: 'VERTIEFUNG · 01 INFORMATIK',
+        title: 'Nachvollziehbare Systeme statt unnötiger Komplexität',
+        text: 'Moderne IT-Infrastrukturen sind oft hochgradig vernetzt. Gute Systemarchitektur zeichnet sich für mich dadurch aus, dass Abhängigkeiten bewusst gewählt, Prozesse sauber dokumentiert und Lösungen langfristig wartbar bleiben.',
+        accentType: 'cyan'
+      },
+      security: {
+        badge: 'VERTIEFUNG · 02 IT-SECURITY',
+        title: 'Sicherheit als integraler Bestandteil von Anfang an',
+        text: 'Informationssicherheit lässt sich nicht nachträglich aufsetzen. Entscheidend ist ein realistisches Verständnis für Risiken, klare Verantwortlichkeiten und technische Schutzmassnahmen, die im Alltag tatsächlich funktionieren.',
+        accentType: 'cyan'
+      },
+      gesellschaft: {
+        badge: 'VERTIEFUNG · 03 POLITIK & GESELLSCHAFT',
+        title: 'Digitalisierung im Dienst der Gesellschaft',
+        text: 'Technische Entwicklungen verändern, wie wir arbeiten, kommunizieren und Entscheidungen treffen. Mir ist wichtig, diesen Wandel kritisch, konstruktiv und mit Blick auf die Menschen in unserer Region zu begleiten.',
+        accentType: 'amber'
+      }
+    };
+
+    function selectPillar(key) {
+      const data = pillarDetails[key];
+      if (!data) return;
+
+      // Alle Karten zurücksetzen
+      document.querySelectorAll('.pillar-card').forEach((card) => {
+        card.classList.remove(
+          'border-2',
+          'border-paper-accent',
+          'dark:border-midnight-accent',
+          'border-paper-politics',
+          'dark:border-midnight-politics'
+        );
+        card.classList.add('border', 'border-paper-border', 'dark:border-midnight-border');
+      });
+
+      // Aktive Karte hervorheben
+      const activeCard = document.getElementById(`pillar-card-${key}`);
+      if (activeCard) {
+        activeCard.classList.remove('border', 'border-paper-border', 'dark:border-midnight-border');
+        activeCard.classList.add('border-2');
+        if (data.accentType === 'amber') {
+          activeCard.classList.add('border-paper-politics', 'dark:border-midnight-politics');
+        } else {
+          activeCard.classList.add('border-paper-accent', 'dark:border-midnight-accent');
+        }
+      }
+
+      // Detail-Panel aktualisieren
+      const badgeEl = document.getElementById('detail-badge');
+      badgeEl.textContent = data.badge;
+      badgeEl.className = data.accentType === 'amber'
+        ? 'font-mono text-xs uppercase tracking-wider font-semibold text-paper-politics dark:text-midnight-politics'
+        : 'font-mono text-xs uppercase tracking-wider font-semibold text-paper-accent dark:text-midnight-accent';
+
+      document.getElementById('detail-title').textContent = data.title;
+      document.getElementById('detail-text').textContent = data.text;
+    }
+
+    // 2. OpenPGP Funktionen (Kopieren, .asc Download, Modal-Ansicht)
+    function copyFingerprint() {
+      copyText(PGP_FINGERPRINT, 'OpenPGP-Fingerprint kopiert');
+    }
+
+    function downloadPublicKey() {
+      const blob = new Blob([PGP_PUBLIC_KEY + '\n'], { type: 'application/pgp-keys;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'simon-ruefenacht.asc';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+      showToast('simon-ruefenacht.asc heruntergeladen');
+    }
+
+    function openPgpKeyModal() {
+      document.getElementById('info-modal-title').textContent = 'OPENPGP PUBLIC KEY · 0x186CBAB8BD26987C';
+      document.getElementById('info-modal-content').innerHTML = `
+        <div class="space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 rounded-xl bg-paper-bg dark:bg-midnight-bg border border-paper-border dark:border-midnight-border text-xs font-mono">
+            <div>
+              <span class="text-paper-muted dark:text-midnight-muted block text-[10px]">FINGERPRINT (ED25519 / CV25519)</span>
+              <span class="text-paper-text dark:text-midnight-text font-medium select-all">${PGP_FINGERPRINT}</span>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <button type="button" onclick="copyText(PGP_PUBLIC_KEY, 'Public Key Block kopiert')"
+                class="px-3 py-1.5 rounded-lg bg-paper-card dark:bg-midnight-card border border-paper-border dark:border-midnight-border hover:border-paper-accent dark:hover:border-midnight-accent text-paper-text dark:text-midnight-text transition-colors cursor-pointer">
+                Block kopieren
+              </button>
+              <button type="button" onclick="downloadPublicKey()"
+                class="px-3 py-1.5 rounded-lg bg-paper-accent dark:bg-midnight-accent text-white dark:text-slate-950 font-medium transition-colors cursor-pointer">
+                .asc laden
+              </button>
+            </div>
+          </div>
+          <pre class="p-4 rounded-xl bg-slate-950 text-slate-200 font-mono text-xs overflow-x-auto border border-slate-800 select-all leading-relaxed">${PGP_PUBLIC_KEY}</pre>
+        </div>
+      `;
+      showInfoModal();
+    }
+
+    // 3. Impressum & Datenschutz Modal
+    function openLegalModal() {
+      document.getElementById('info-modal-title').textContent = 'IMPRESSUM & DATENSCHUTZ';
+      document.getElementById('info-modal-content').innerHTML = `
+        <div class="space-y-6 text-sm text-paper-muted dark:text-midnight-muted leading-relaxed">
+          <div class="space-y-2">
+            <p class="font-mono text-xs uppercase tracking-wider text-paper-accent dark:text-midnight-accent font-semibold">Impressum</p>
+            <h4 class="font-serif text-lg font-bold text-paper-text dark:text-midnight-text">Angaben zum Betreiber</h4>
+            <p class="text-paper-text dark:text-midnight-text font-medium">
+              Simon Rüfenacht<br>
+              Langenthal, Schweiz<br>
+              <a href="mailto:simon@ruefenacht.net" class="text-paper-accent dark:text-midnight-accent hover:underline">simon@ruefenacht.net</a>
+            </p>
+            <p>Verantwortlich für die Inhalte dieser Webseite ist Simon Rüfenacht. Für Inhalte externer verlinkter Seiten sind ausschliesslich deren Betreiber verantwortlich.</p>
+          </div>
+
+          <div class="pt-4 border-t border-paper-border dark:border-midnight-border space-y-2">
+            <p class="font-mono text-xs uppercase tracking-wider text-paper-accent dark:text-midnight-accent font-semibold">Datenschutz</p>
+            <h4 class="font-serif text-lg font-bold text-paper-text dark:text-midnight-text">Datenschutzerklärung</h4>
+            <p>Diese Webseite wird als statische Webseite über GitHub Pages und Cloudflare bereitgestellt. Beim Aufruf werden technisch erforderliche Verbindungsdaten (z. B. IP-Adresse, Zeitpunkt, Browserinformationen) durch die Infrastruktur-Anbieter verarbeitet.</p>
+            <p>Es werden keine Analyse- oder Werbetracking-Cookies eingesetzt. Bei einer Kontaktaufnahme per E-Mail werden deine Angaben ausschliesslich zur Bearbeitung deiner Anfrage verwendet.</p>
+          </div>
+        </div>
+      `;
+      showInfoModal();
+    }
+
+    // 4. Modal Steuerung
+    function showInfoModal() {
+      const modal = document.getElementById('info-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeInfoModal() {
+      const modal = document.getElementById('info-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.getElementById('info-modal').addEventListener('click', (event) => {
+      if (event.target === event.currentTarget) {
+        closeInfoModal();
+      }
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        closeInfoModal();
+      }
+    });
+
+    // 5. Zwischenablage & Toast-Benachrichtigung
+    let toastTimeout;
+
+    function copyText(text, successMessage) {
+      const fallbackCopy = () => {
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+          document.execCommand('copy');
+          showToast(successMessage);
+        } catch (err) {
+          showToast('Kopieren fehlgeschlagen');
+        }
+        document.body.removeChild(textarea);
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast(successMessage);
+        }).catch(() => {
+          fallbackCopy();
+        });
+      } else {
+        fallbackCopy();
+      }
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = message;
+
+      toast.classList.remove('translate-y-20', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.remove('translate-y-0', 'opacity-100');
+        toast.classList.add('translate-y-20', 'opacity-0');
+      }, 2800);
+    }
+
+    // 6. Dark / Light Mode Umschalter & Mobile Navigation
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    });
+
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIconOpen = document.getElementById('menu-icon-open');
+    const menuIconClose = document.getElementById('menu-icon-close');
+
+    function toggleMobileMenu(forceClose = false) {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      const shouldOpen = forceClose ? false : isHidden;
+
+      mobileMenu.classList.toggle('hidden', !shouldOpen);
+      menuIconOpen.classList.toggle('hidden', shouldOpen);
+      menuIconClose.classList.toggle('hidden', !shouldOpen);
+      mobileMenuBtn.setAttribute('aria-expanded', String(shouldOpen));
+    }
+
+    mobileMenuBtn.addEventListener('click', () => toggleMobileMenu());
+
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => toggleMobileMenu(true));
+    });
+
+    // Aktuelles Jahr im Footer setzen
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
